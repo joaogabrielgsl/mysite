@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artículo — João Gabriel</title>
+  <meta name="theme-color" content="#0a0c0b">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/articles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="article">
+  <div class="curtain" aria-hidden="true"><span class="curtain__line"></span></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <a class="skip" href="#main" data-t="skip">Saltar al contenido</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <article>
+      <header class="article-head wrap">
+        <a class="article-head__back label" id="article-back" href="articles.html" data-reveal data-intro><span aria-hidden="true">←</span><span data-t="articles_back"></span></a>
+        <h1 class="article-head__title" id="article-title" data-split="words" data-intro></h1>
+        <div class="article-head__meta" id="article-meta" data-reveal data-intro></div>
+      </header>
+      <div class="article-body wrap" id="article-body"></div>
+    </article>
+    <nav class="article-next" id="article-next" aria-label="Articles"></nav>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <noscript><p>Este sitio necesita JavaScript para mostrar su contenido. · This site needs JavaScript to show its content.</p></noscript>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/vendor/marked.umd.js"></script>
+  <script src="content/site.js"></script>
+  <script src="content/articles.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/posts.js"></script>
+  <script src="assets/js/articles.js"></script>
+</body>
+</html>

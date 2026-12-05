@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi historia — João Gabriel</title>
+  <meta name="description" content="La historia de João Gabriel en una línea de tiempo interactiva: de Goiás, Brasil, a Ávila y Madrid.">
+  <meta name="theme-color" content="#0a0c0b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mi historia — João Gabriel">
+  <meta property="og:description" content="De Goiás a Madrid, en una línea de tiempo interactiva.">
+  <link rel="alternate" hreflang="es" href="story.html?lang=es">
+  <link rel="alternate" hreflang="pt-BR" href="story.html?lang=pt">
+  <link rel="alternate" hreflang="en" href="story.html?lang=en">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/articles.css">
+  <link rel="stylesheet" href="assets/css/story.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="story" class="story">
+  <div class="curtain" aria-hidden="true"><span class="curtain__line"></span></div>
+  <a class="skip" href="#main" data-t="skip">Saltar al contenido</a>
+  <header id="site-header"></header>
+
+  <div class="story-year" id="story-year" aria-hidden="true"></div>
+
+  <main id="main">
+    <section class="page-head wrap">
+      <h1 class="page-head__title">
+        <span data-split="words" data-intro data-t="story_h1_a"></span>
+        <span class="it" data-split="words" data-intro data-t="story_h1_b"></span>
+      </h1>
+      <div class="page-head__row">
+        <p class="page-head__intro" id="story-intro" data-reveal data-intro></p>
+        <div class="page-head__aside" data-reveal data-intro>
+          <p id="story-hint"></p>
+          <button class="btn story-play" id="story-play" type="button"><span data-t="play"></span><span class="arrow" aria-hidden="true">→</span></button>
+          <p class="story-draft" id="story-draft"></p>
+        </div>
+      </div>
+    </section>
+
+    <div id="chapters"></div>
+  </main>
+
+  <div class="hud is-off" id="hud" role="group" data-t-label="timeline"></div>
+
+  <footer id="site-footer"></footer>
+  <noscript><p>Este sitio necesita JavaScript para mostrar su contenido. · This site needs JavaScript to show its content.</p></noscript>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="content/site.js"></script>
+  <script src="content/story.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/story.js"></script>
+</body>
+</html>
